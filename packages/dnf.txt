@@ -2,3 +2,4 @@
 # One package name per line. Lines starting with # are ignored.
 
 gnome-tweaks
+wireguard-tools

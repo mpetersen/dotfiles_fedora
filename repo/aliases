@@ -30,5 +30,16 @@ function poddy() {
 
 # directory listing shortcut
 function la() {
-  ls -la
+  ls -la "$@"
+}
+
+# activate vpn
+# Create or edit the configuration file located at /etc/wireguard/wg0.conf
+function vpn-up {
+  sudo wg-quick up wg0
+}
+
+# deactivate vpn
+function vpn-down {
+  sudo wg-quick down wg0
 }
